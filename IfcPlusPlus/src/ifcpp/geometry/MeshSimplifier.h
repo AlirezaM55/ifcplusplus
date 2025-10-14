@@ -23,7 +23,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OU
 #include <ifcpp/geometry/GeometryInputData.h>
 
 
-class MeshSimplifier
+class IFCQUERY_EXPORT MeshSimplifier
 {
 public:
 	/**

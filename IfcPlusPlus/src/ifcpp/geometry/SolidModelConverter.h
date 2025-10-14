@@ -33,7 +33,7 @@ class ProfileCache;
 class StylesConverter;
 class Sweeper;
 
-class SolidModelConverter : public StatusCallback
+class IFCQUERY_EXPORT SolidModelConverter : public StatusCallback
 {
 public:
 	shared_ptr<GeometrySettings>		m_geom_settings;

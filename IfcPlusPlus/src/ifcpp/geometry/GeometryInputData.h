@@ -305,7 +305,7 @@ bool checkPolyhedronData(const shared_ptr<carve::input::PolyhedronData>& poly_da
 bool fixPolyhedronData(const shared_ptr<carve::input::PolyhedronData>& poly_data, const GeomProcessingParams& params);
 bool reverseFacesInPolyhedronData(const shared_ptr<carve::input::PolyhedronData>& poly_data);
 
-class ItemShapeData
+class IFCQUERY_EXPORT ItemShapeData
 {
 public:
 	weak_ptr<ProductShapeData>					m_product;		// IFC product to which the item belongs
